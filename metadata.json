@@ -1,0 +1,8 @@
+{
+  "name": "Limestone Delivery Records",
+  "description": "A clean, modern, and responsive system for managing and filtering limestone delivery records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
