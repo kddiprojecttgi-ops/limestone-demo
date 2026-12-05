@@ -49,9 +49,12 @@ export const STRINGS = {
     lblTruckNumber: "Truck Number",
     lblRegisteredOwner: "Registered Owner",
     lblWarehouseNumber: "Warehouse Number",
+    lblRemark: "Remark",
+    lblOptionalBadge: "(Optional)",
     placeholderSelectTruck: "-- Select Truck Number --",
     placeholderSelectOwner: "-- Select Owner Name --",
     placeholderSelectWarehouse: "-- Select Warehouse --",
+    placeholderRemark: "Optional note or delivery remark...",
     btnCancelEdit: "Cancel Edit",
     btnAddRecord: "Add Record",
     btnSaveChanges: "Save Changes",
@@ -69,6 +72,7 @@ export const STRINGS = {
     colTruckNum: "Truck Num",
     colOwner: "Owner",
     colWarehouseNo: "Warehouse No",
+    colRemark: "Remark",
     colOperations: "Operations",
     
     // Filters Row Placeholders & Indicators
@@ -78,6 +82,7 @@ export const STRINGS = {
     filterTruckPlaceholder: "Search truck...",
     filterOwnerPlaceholder: "Search owner name...",
     filterWhPlaceholder: "Search WH ID...",
+    filterRemarkPlaceholder: "Search remark...",
     filterAllTrucks: "-- All Trucks --",
     filterAllOwners: "-- All Owners --",
     filterAllWarehouses: "-- All Warehouses --",
